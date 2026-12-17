@@ -9,27 +9,27 @@ ng () {
 
 res=0
 
-out=$(echo eEze | ./frequency_comparison)
+out=$(echo eEze | ./f_c)
 [ "$?" = 0 ]            || ng "$LINENO"
 [ "${out}" = 3.00 ] || ng "$LINENO"
 
-out=$(echo eZ z | ./frequency_comparison)
+out=$(echo eZ z | ./f_c)
 [ "$?" = 0 ]            || ng "$LINENO"
 [ "${out}" = 0.50 ] || ng "$LINENO"
 
-out=$(echo eEあ7!z* | ./frequency_comparison)
+out=$(echo eEあ7!z* | ./f_c)
 [ "$?" = 0 ]            || ng "$LINENO"
 [ "${out}" = 2.00 ] || ng "$LINENO"
 
-out=$(echo zzZZzz | ./frequency_comparison)
+out=$(echo zzZZzz | ./f_c)
 [ "$?" = 0 ]            || ng "$LINENO"
 [ "${out}" = 0.00 ] || ng "$LINENO"
 
-out=$(echo あいうえおrp50{} | ./frequency_comparison)
+out=$(echo あいうえおrp50{} | ./f_c)
 [ "$?" = 1 ]            || ng "$LINENO"
 [ "${out}" = "" ] || ng "$LINENO"
 
-out=$(echo eeEEE | ./frequency_comparison)
+out=$(echo eeEEE | ./f_c)
 [ "$?" = 1 ]            || ng "$LINENO"
 [ "${out}" = "" ] || ng "$LINENO"
 

@@ -1,12 +1,12 @@
 # command_strage
 このリポジトリは自作したコマンドを置いておくためのものである。
-# frequency_comparisonコマンド
+# f_cコマンド(frequency_comparisonコマンド)
 ![test](https://github.com/nanano35/command_strage/actions/workflows/test.yml/badge.svg)
 
 渡されたテキストにおいて、アルファベットの"e"は"z"の何倍存在するかを表示する。
 ## 使用例
 ```
-$ cat sample_text.txt | ./frequency_comparison  
+$ cat sample_text.txt | ./f_c  
 4.62
 ```
 ## 必要なソフトウェア
