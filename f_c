@@ -23,6 +23,7 @@ while (ch := sys.stdin.read(1)) != "":
         continue
 
 if z_counter == 0:
+    print("error: 'z' or 'Z' was not found in input", file=sys.stderr)
     sys.exit(1)
 
 ratio = e_counter / z_counter 
